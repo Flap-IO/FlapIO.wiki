@@ -3,11 +3,11 @@
 <!--StartFragment--><html><head></head><body><h1>Team and Roadmap</h1>
 <h2>Roles (3 team members)</h2>
 
-Role | Responsibility | Status
--- | -- | --
-Game Developer | Bird, Pipe, FlappyBirdGame | Done
-RL Environment & ML/Training Engineer | FlappyBirdEnv, reward shaping, PPO agent, training, checkpointing | Done
-Evaluation & Documentation | demo recording, reward curves, report, presentation | Pending
+Role | Name | Responsibility | Status
+-- | -- | -- | --
+Game Developer | NISHRIT KASHYAP (24EA4CS28) | Bird, Pipe, FlappyBirdGame | Done
+RL Environment & ML/Training Engineer | YUVRAJJIT BARUAH (24EA4CS45) | FlappyBirdEnv, reward shaping, PPO agent, training, checkpointing | Done
+Evaluation & Documentation | SHILPI RAJKUMARI (24EA4CS39) | demo recording, reward curves, report, presentation | Pending
 
 
 <h2>Roadmap</h2>
